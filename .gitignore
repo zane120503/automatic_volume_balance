@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Tools/IDE
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Build/Dist
+build/
+dist/
+*.egg-info/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Audio samples/output
+samples/
+!samples/.gitkeep
+outputs/
+!outputs/.gitkeep

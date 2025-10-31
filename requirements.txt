@@ -1,0 +1,4 @@
+pydub==0.25.1
+numpy==2.1.2
+soundfile==0.12.1
+pyloudnorm==0.1.1
